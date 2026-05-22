@@ -1,0 +1,46 @@
+.sidebar .nav-link:hover {
+    background-color: rgb(160, 158, 158);
+    border-radius: 5px;
+}
+
+.card-hadir {
+    background-color: rgb(106, 255, 13);
+    color: white;
+    border-radius: 10px;
+}
+
+.card-izin {
+    background-color: rgb(255, 190, 11);
+    color: white;
+    border-radius: 10px;
+}
+
+.card-sakit {
+    background-color: rgb(11, 161, 215);
+    color: white;
+    border-radius: 10px;
+}
+
+.card-alpha {
+    background-color: #c70101;
+    color: white;
+    border-radius: 10px;
+}
+
+.btn-custom {
+    background-color: hsl(216, 100%, 69%);
+    color: white;
+}
+
+.btn-custom:hover {
+    background-color: #0b5ed7;
+    color: white;
+}
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        min-height: auto;
+    }
+
+}
